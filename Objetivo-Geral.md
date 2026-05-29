@@ -1,0 +1,1 @@
+Esse projeto tem como objetivo criar uma api para o auxilio de pessoas que cuidam de idosos.
